@@ -73,6 +73,9 @@
     - FastKRR: Kernel Ridge Regression using 'RcppArmadillo' [Software] (published)
     </p>
     <p class="my-enumerate">
+    - FastKRR: an R package for efficient kernel ridge regression with RcppArmadillo (under review)
+    </p>
+    <p class="my-enumerate">
       - spheresmooth (Python): Geometry-aware Spline Smoothing and Geodesic Modeling for Spherical Data in Python [Software] (published)
     </p>
     <p class="my-enumerate">

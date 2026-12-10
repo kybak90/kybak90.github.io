@@ -86,7 +86,7 @@
     - FastKRR: Kernel Ridge Regression using 'RcppArmadillo' [Software] (published)
     </p>
     <p class="my-enumerate">
-    - FastKRR: an R package for efficient kernel ridge regression with RcppArmadillo (under review)
+    - FastKRR: an R package for efficient kernel ridge regression with RcppArmadillo (published)
     </p>
     <p class="my-enumerate">
     - Fusion-penalized kernel regression with latent subgroup identification (under review)

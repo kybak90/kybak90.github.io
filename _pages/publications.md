@@ -305,32 +305,6 @@ effects using inexactly matched data</div>
   <!-- Entry bib key -->
   <div class="col-sm-10">
     <!-- Title -->
-    <div class="title">FastKRR: an R package for efficient kernel ridge regression with RcppArmadillo</div>
-    <!-- Author -->
-    <div class="author">
-    Gyeongmin Kim, Seyoung Lee, Miyoung Jang, Dongha Kim, and
-    <span class="more-authors" title="click to view 1 more author" onclick="
-              var element = $(this);
-              element.attr('title', '');
-              var more_authors_text = element.text() == '1 more author' ? 'Kwan-Young Bak' : '1 more author';
-              var cursorPosition = 0;
-              var textAdder = setInterval(function(){
-                element.html(more_authors_text.substring(0, cursorPosition + 1));
-                if (++cursorPosition == more_authors_text.length){
-                  clearInterval(textAdder);
-                }
-            }, '10');
-          ">1 more author</span>
-    </div>
-  </div> 
-</div>
-
-<br>
-
-<div class="row">
-  <!-- Entry bib key -->
-  <div class="col-sm-10">
-    <!-- Title -->
     <div class="title">TVspline: function estimation based on total-variation penalized splines using R</div>
     <!-- Author -->
     <div class="author">

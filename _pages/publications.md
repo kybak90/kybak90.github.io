@@ -140,7 +140,7 @@ effects using inexactly matched data</div>
   <!-- Entry bib key -->
   <div class="col-sm-10">
     <!-- Title -->
-    <div class="title">Designing Eigen-based C++ backends for statistical and machine learning software: Python and R interfaces</div>
+    <div class="title">Designing Eigen-based C++ backends for software in statistics and machine learning: Python and R interfaces</div>
     <!-- Author -->
     <div class="author">
     Seyoung Lee, <em>Kwan-Young Bak</em>

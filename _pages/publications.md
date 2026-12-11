@@ -28,7 +28,7 @@ This page highlights <span class="spn1">selected publications</span> and <span c
 
 <div style="padding-top: 100px;">
   <h3 class="my-heading">Work in Progress</h3>
-  <p> <span class="spn1">Last updated: November 24, 2026. </span> </p>
+  <p> <span class="spn1">Last updated: December 11, 2026. </span> </p>
 </div>
 
 <br>
@@ -200,6 +200,20 @@ effects using inexactly matched data</div>
     <!-- Author -->
     <div class="author">
     <em>Kwan-Young Bak</em>
+    </div>
+  </div>
+</div>
+
+<br>
+
+<div class="row">
+  <!-- Entry bib key -->
+  <div class="col-sm-10">
+    <!-- Title -->
+    <div class="title">Systemic treatment for advanced hepatocellular carcinoma and localized portal vein tumor thrombosis: loophole in knowledge?</div>
+    <!-- Author -->
+    <div class="author">
+    Taehwa Choi, Lyo Min Kwon, Juil Park, <em>Kwan-Young Bak</em>, Jin Woo Choi
     </div>
   </div>
 </div>

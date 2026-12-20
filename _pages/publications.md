@@ -28,7 +28,7 @@ This page highlights <span class="spn1">selected publications</span> and <span c
 
 <div style="padding-top: 100px;">
   <h3 class="my-heading">Work in Progress</h3>
-  <p> <span class="spn1">Last updated: December 11, 2026. </span> </p>
+  <p> <span class="spn1">Last updated: December 21, 2026. </span> </p>
 </div>
 
 <br>
@@ -36,6 +36,20 @@ This page highlights <span class="spn1">selected publications</span> and <span c
 <div class="publications">
 
 <ol class="bibliography"><li>
+
+<div class="row">
+  <!-- Entry bib key -->
+  <div class="col-sm-10">
+    <!-- Title -->
+    <div class="title">Mathematical Statistics: From Probability and Statistical Inference to the Theoretical Foundations of Machine Learning (Book)</div>
+    <!-- Author -->
+    <div class="author">
+    <em>Kwan-Young Bak</em>, Jae-Hwan Jhong, Hyungwoo Kim, Taehwa Choi
+    </div>
+  </div>
+</div>
+
+<br>
 
 <div class="row">
   <!-- Entry bib key -->

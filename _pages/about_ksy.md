@@ -84,7 +84,7 @@
       - Comparison of multi-risk perceptions and sociodemographic characteristics in South Korea: cognitive and affective dimensions (published)
     </p>
     <p class="my-enumerate">
-      - Establishing a panel dataset for the survey on the effects of minimum wage implementation (published)
+      - Approaches to Constructing Panel Data for the Survey on the Effects of Minimum Wage Implementation (published)
     </p>
     <p class="my-enumerate">
       - Political party preference, accountability, and risk perception: crowd crush in South Korea (under review)

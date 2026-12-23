@@ -81,7 +81,7 @@
     - Role of government and information trust in public perception of environmental risk: a case study of treated contaminated water discharge in Fukushima (published)
     </p>
     <p class="my-enumerate">
-      - Establishing a panel dataset for the survey on the effects of minimum wage implementation (published)
+      - Approaches to Constructing Panel Data for the Survey on the Effects of Minimum Wage Implementation (published)
     </p>
   </li>
 </ul>

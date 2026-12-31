@@ -67,7 +67,7 @@
 
     <span class="spn5">First Job</span>
     <p class="my-enumerate">
-      <i class="fa-solid fa-briefcase" style="font-size:0.7rem"></i> Research Assistant, Marketing Research Division, Gallup Korea
+      <i class="fa-solid fa-briefcase" style="font-size:0.7rem"></i> A. Manager, Panel Business Division, Macromill Embrain
     </p>
 
 </li>
